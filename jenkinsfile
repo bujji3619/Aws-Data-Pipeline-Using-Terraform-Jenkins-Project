@@ -1,0 +1,34 @@
+pipeline {
+
+ agent any
+
+ stages {
+
+  stage('Checkout') {
+   steps {
+    git branch: 'main',
+    url: 'https://github.com/bujji3619/Aws-Data-Pipeline-Using-Terraform-Jenkins-Project.git'
+   }
+  }
+
+  stage('Terraform Init') {
+   steps {
+    sh 'terraform init'
+   }
+  }
+
+  stage('Terraform Plan') {
+   steps {
+    sh 'terraform plan'
+   }
+  }
+
+  stage('Terraform Apply') {
+   steps {
+    sh 'terraform apply -auto-approve'
+   }
+  }
+
+ }
+
+}

@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Terraform plan
+*.tfplan
+
+# Lambda zip
+lambda.zip
+
+# Crash logs
+crash.log# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform.lock.hcl
+
+# Lambda package
+lambda.zip
